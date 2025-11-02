@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body{
+            background-color: rgba(0, 0, 0, 0.132);
+        }
+
+        #people {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .eachItem {
+            width: 210px;
+            height: 380px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+            padding: 10px;
+            margin: 20px;
+            margin-bottom: 20px;
+        }
+
+        .subeach {
+            display: flex;
+        }
+
+        #sign {
+            font-size: 10px;
+            margin-top: 5px;
+        }
+
+        #price {
+            margin-right: 5px;
+            font-weight: bold;
+        }
+
+        #price2 {
+            font-size: 10px;
+            text-decoration: line-through;
+            margin-top: 4px;
+            margin-right: 5px;
+        }
+
+        #sold {
+            font-weight: 100;
+            font-size: 10px;
+            margin-top: 4px;
+            margin-right: 5px;
+        }
+
+        #discount {
+            border: 1px solid orange;
+            color: orange;
+            font-size: 10px;
+            padding: 3px;
+            font-weight: bold;
+            margin-right:10px ;
+        }
+
+        #cart{
+            color: rgba(0, 0, 0, 0.581);
+        }
+
+        #cart :hover{
+            color: black;
+        }
+
+        .eachItem img {
+            width: 200px;
+            height: 250px;
+            display: block;
+            margin: auto;
+            transition: transform 0.25s ease;
+        }
+
+        .eachItem img:hover{
+            transform: scale(1.05);
+        }
+
+        .itemName {
+            font-size: 15px;
+        }
+
+        .lasteach{
+            margin-top: 14px;
+            font-size: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="people"></div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
